@@ -49,6 +49,7 @@ em{font-style:normal;color:var(--red)}
 .option{display:grid;grid-template-columns:6fr 5fr;gap:clamp(40px,6vw,96px);align-items:center;padding-top:0;perspective:1600px}
 .meal{background:var(--paper);border-radius:12px;padding:clamp(28px,3.6vw,52px);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .35s cubic-bezier(.2,.8,.2,1)}
 .meal h2{margin:8px 0 20px}.meal .fig{margin:28px 0;font-size:20px}.meal a{color:var(--ink);text-underline-offset:4px}
+.meal .fig+.extra{margin:-12px 0 24px}
 .equip dl{max-width:none}.equip dl div{padding:18px 0}.equip dd{color:var(--ink);font-weight:700}
 .place{display:grid;grid-template-columns:1fr 1fr;background:var(--paper);align-items:center}
 .place img{width:100%;height:min(86vh,820px);object-fit:cover;object-position:50% 45%}
